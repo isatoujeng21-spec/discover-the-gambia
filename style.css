@@ -1,0 +1,131 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box ;
+}
+
+* body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: aliceblue;
+    color: #222222;
+}
+
+header {
+    padding: 20px;
+    background-color: forestgreen;
+    color: #222222;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex; 
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+}
+
+.active {
+    font-weight: bold;
+}
+
+main {
+    margin: 0;
+    max-width: 900px;
+    padding: 20px;
+}
+
+section {
+   margin-bottom: 30px;
+}
+
+.hero {
+    padding: 30px;
+    background: #eef5ee;
+}
+
+.cards {
+    display: flex;
+    gap: 17px;
+    flex-wrap: wrap;
+}
+
+.card {
+    width: 20%;
+    height: 50pxx;
+    object-fit: cover;
+    padding: 18px;
+    flex-wrap: wrap;
+    gap: 15px;
+    border: 1px solid #dddddd;
+    border-radius: 10px;
+    background-color: white;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 12px;
+    padding: 10px;
+    background-color:forestgreen ;
+    color:white ;
+    text-decoration: none;
+    border-radius: 6pxs;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid;
+}
+
+td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid;
+}
+
+label {
+    display: block;
+    margin-top: 12px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid;
+}
+
+button {
+    margin-top: 16px;
+    padding: 12px 20px ;
+    background-color: forestgreen;
+    color: white;
+    border: none;
+    border-radius: 6px;
+}
+
+footer {
+    padding: 20px;
+    background-color: forestgreen;
+    color: black;
+}
+
+.footer-columns {
+    display: flex;
+    gap: 20px;
+}
